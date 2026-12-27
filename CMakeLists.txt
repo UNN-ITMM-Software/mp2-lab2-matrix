@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.10)
+project(mp2_lab2_matrix)
+set(CMAKE_CXX_STANDARD 17)
+include_directories(include gtest)
+add_executable(test_matrix gtest/gtest-all.cc test/test_main.cpp test/test_tmatrix.cpp test/test_tvector.cpp)
+target_link_libraries(test_matrix pthread)
